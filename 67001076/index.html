@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Real Madrid CF — Temporada 2025/26</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Raleway:wght@300;400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar">
+    <div class="nav-logo">
+      <div class="shield"></div>
+      <span>REAL MADRID CF</span>
+    </div>
+    <ul class="nav-links">
+      <li><button onclick="showSection('inicio')" id="btn-inicio" class="active">Inicio</button></li>
+      <li><button onclick="showSection('jugadores')" id="btn-jugadores">Jugadores</button></li>
+      <li><button onclick="showSection('tabla')" id="btn-tabla">Posiciones</button></li>
+    </ul>
+    <button id="btn-inscribirse" class="inscribe-btn" onclick="openRegistration()">Inscribirse</button>
+      
+    <div class="nav-season">Temporada 2025/26</div>
+  </nav>
+
+  <!-- ===== SECCIÓN INICIO ===== -->
+  <section id="inicio" class="visible">
+
+    <!-- HERO -->
+    <div class="hero">
+      <div class="hero-particles" id="particles"></div>
+      <div class="hero-content">
+        <div class="hero-badge">Real Madrid CF</div>
+        <div class="hero-sub">El Club Más Grande del Mundo · Desde 1902</div>
+        <div class="hero-season">⚽ Temporada 2025 / 26</div>
+        <button class="hero-cta" onclick="showSection('jugadores')">Ver Plantilla</button>
+      </div>
+    </div>
+
+    <!-- TROFEOS -->
+    <div class="trophies-section">
+      <h2 class="section-title">Palmarés Histórico</h2>
+      <div class="trophies-grid">
+        <div class="trophy-card">
+          <div class="trophy-icon">🏆</div>
+          <div class="trophy-num">15</div>
+          <div class="trophy-name">Champions League</div>
+        </div>
+        <div class="trophy-card">
+          <div class="trophy-icon">🥇</div>
+          <div class="trophy-num">36</div>
+          <div class="trophy-name">Liga Española</div>
+        </div>
+        <div class="trophy-card">
+          <div class="trophy-icon">🏅</div>
+          <div class="trophy-num">20</div>
+          <div class="trophy-name">Copa del Rey</div>
+        </div>
+        <div class="trophy-card">
+          <div class="trophy-icon">🌍</div>
+          <div class="trophy-num">8</div>
+          <div class="trophy-name">Mundial de Clubes</div>
+        </div>
+        <div class="trophy-card">
+          <div class="trophy-icon">⭐</div>
+          <div class="trophy-num">5</div>
+          <div class="trophy-name">Supercopa Europa</div>
+        </div>
+        <div class="trophy-card">
+          <div class="trophy-icon">🎖️</div>
+          <div class="trophy-num">13</div>
+          <div class="trophy-name">Supercopa España</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- HISTORIA -->
+    <div class="history-section">
+      <h2 class="section-title">Historia del Club</h2>
+      <p class="history-text">
+        El Real Madrid Club de Fútbol fue fundado el 6 de marzo de <strong>1902</strong> en Madrid, España. Originalmente llamado Madrid Foot-Ball Club, en 1920 el rey Alfonso XIII le otorgó el título de "Real", convirtiéndolo en símbolo del fútbol español y mundial.
+      </p>
+      <p class="history-text">
+        Con <strong>15 Copas de Europa / Champions League</strong>, el Real Madrid ostenta el récord absoluto de victorias en la competición más importante del mundo. Ha sido elegido por la FIFA como el <em>Mejor Club del Siglo XX</em> y es la institución deportiva más valiosa del planeta.
+      </p>
+      <p class="history-text">
+        Su historia está marcada por figuras legendarias: Di Stéfano, Puskás, Zidane, Raúl, Ronaldo Nazário, Cristiano Ronaldo y hoy Vinicius Jr., Kylian Mbappé y Jude Bellingham lideran una nueva era dorada bajo las órdenes de Carlo Ancelotti.
+      </p>
+
+      <h2 class="section-title" style="margin-top:3rem">Línea del Tiempo</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-year">1902</div>
+          <div class="timeline-desc">Fundación del club por Julián Palacios y aficionados madrileños. Primer campeonato de España conquistado ese mismo año.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">1920</div>
+          <div class="timeline-desc">El rey Alfonso XIII concede el título de "Real" al club. Nace el escudo coronado que el mundo reconoce hoy.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">1947</div>
+          <div class="timeline-desc">Inauguración del Estadio Santiago Bernabéu, que con su remodelación 2022-2023 se convirtió en el estadio más moderno del mundo.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">1956–60</div>
+          <div class="timeline-desc">5 Copas de Europa consecutivas. Di Stéfano y Puskás dominan Europa de forma absoluta. Nadie lo ha igualado.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">2000</div>
+          <div class="timeline-desc">FIFA elige al Real Madrid como el Mejor Club del Siglo XX. Un reconocimiento que resume más de 100 años de grandeza.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">2013–18</div>
+          <div class="timeline-desc">Era Zidane como entrenador: 4 Champions en 5 años, incluyendo 3 consecutivas. Récord histórico absoluto.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">2022</div>
+          <div class="timeline-desc">14ª Champions League con remontadas épicas ante PSG, Chelsea, City y Liverpool. La épica madridista en su máximo esplendor.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">2024</div>
+          <div class="timeline-desc">15ª Champions League y llegada de Kylian Mbappé. El proyecto más ambicioso del fútbol moderno toma forma.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">2025</div>
+          <div class="timeline-desc">Temporada 2025/26 arranca con una plantilla histórica. El Bernabéu ya renovado ruge con más fuerza que nunca.</div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ===== SECCIÓN JUGADORES ===== -->
+  <section id="jugadores">
+
+    <div class="players-header">
+      <h2 class="section-title" style="margin:0 0 0.4rem">Plantilla 2025/26</h2>
+      <p class="players-sub">Real Madrid Club de Fútbol · Temporada 2025/26</p>
+      <div class="gender-tabs">
+        <button class="tab-btn active" onclick="showPlayers('masc', this)">⚽ Equipo Masculino</button>
+        <button class="tab-btn" onclick="showPlayers('fem', this)">⚽ Equipo Femenino</button>
+      </div>
+    </div>
+
+    <div class="players-wrapper">
+      <!-- MASCULINO -->
+      <div id="players-masc" class="players-grid visible-grid">
+
+        <div class="pos-label">Porteros</div>
+        <div class="player-card"><div class="player-number">1</div><div class="player-name">Thibaut Courtois</div><div class="player-pos">Portero</div><div class="player-nat">🇧🇪 Bélgica</div></div>
+        <div class="player-card"><div class="player-number">13</div><div class="player-name">Andriy Lunin</div><div class="player-pos">Portero</div><div class="player-nat">🇺🇦 Ucrania</div></div>
+        <div class="player-card"><div class="player-number">25</div><div class="player-name">Fran González</div><div class="player-pos">Portero</div><div class="player-nat">🇪🇸 España</div></div>
+
+        <div class="pos-label">Defensas</div>
+        <div class="player-card"><div class="player-number">2</div><div class="player-name">Dani Carvajal</div><div class="player-pos">Lateral Derecho</div><div class="player-nat">🇪🇸 España</div></div>
+        <div class="player-card"><div class="player-number">3</div><div class="player-name">Éder Militão</div><div class="player-pos">Central</div><div class="player-nat">🇧🇷 Brasil</div></div>
+        <div class="player-card"><div class="player-number">4</div><div class="player-name">David Alaba</div><div class="player-pos">Central</div><div class="player-nat">🇦🇹 Austria</div></div>
+        <div class="player-card"><div class="player-number">22</div><div class="player-name">Antonio Rüdiger</div><div class="player-pos">Central</div><div class="player-nat">🇩🇪 Alemania</div></div>
+        <div class="player-card"><div class="player-number">6</div><div class="player-name">Raúl Asencio</div><div class="player-pos">Central</div><div class="player-nat">🇪🇸 España</div></div>
+        <div class="player-card"><div class="player-number">23</div><div class="player-name">Ferland Mendy</div><div class="player-pos">Lateral Izquierdo</div><div class="player-nat">🇫🇷 Francia</div></div>
+        <div class="player-card"><div class="player-number">17</div><div class="player-name">Lucas Vázquez</div><div class="player-pos">Lateral Derecho</div><div class="player-nat">🇪🇸 España</div></div>
+        <div class="player-card"><div class="player-number">19</div><div class="player-name">Fran García</div><div class="player-pos">Lateral Izquierdo</div><div class="player-nat">🇪🇸 España</div></div>
+
+        <div class="pos-label">Mediocampistas</div>
+        <div class="player-card"><div class="player-number">10</div><div class="player-name">Luka Modrić</div><div class="player-pos">Mediocampista</div><div class="player-nat">🇭🇷 Croacia</div></div>
+        <div class="player-card"><div class="player-number">5</div><div class="player-name">Jude Bellingham</div><div class="player-pos">Mediocampista</div><div class="player-nat">🏴󠁧󠁢󠁥󠁮󠁧󠁿 Inglaterra</div></div>
+        <div class="player-card"><div class="player-number">18</div><div class="player-name">Aurélien Tchouaméni</div><div class="player-pos">Mediocampista</div><div class="player-nat">🇫🇷 Francia</div></div>
+        <div class="player-card"><div class="player-number">12</div><div class="player-name">Eduardo Camavinga</div><div class="player-pos">Mediocampista</div><div class="player-nat">🇫🇷 Francia</div></div>
+        <div class="player-card"><div class="player-number">15</div><div class="player-name">Federico Valverde</div><div class="player-pos">Mediocampista</div><div class="player-nat">🇺🇾 Uruguay</div></div>
+        <div class="player-card"><div class="player-number">24</div><div class="player-name">Arda Güler</div><div class="player-pos">Mediocampista</div><div class="player-nat">🇹🇷 Turquía</div></div>
+
+        <div class="pos-label">Delanteros</div>
+        <div class="player-card star-player"><div class="player-number">9</div><div class="player-name">Kylian Mbappé</div><div class="player-pos">Delantero Centro</div><div class="player-nat">🇫🇷 Francia</div><div class="star-badge">⭐ Estrella</div></div>
+        <div class="player-card star-player"><div class="player-number">7</div><div class="player-name">Vinicius Jr.</div><div class="player-pos">Delantero</div><div class="player-nat">🇧🇷 Brasil</div><div class="star-badge">⭐ Estrella</div></div>
+        <div class="player-card"><div class="player-number">11</div><div class="player-name">Rodrygo Goes</div><div class="player-pos">Delantero</div><div class="player-nat">🇧🇷 Brasil</div></div>
+        <div class="player-card"><div class="player-number">20</div><div class="player-name">Brahim Díaz</div><div class="player-pos">Delantero</div><div class="player-nat">🇪🇸 España</div></div>
+        <div class="player-card"><div class="player-number">16</div><div class="player-name">Endrick</div><div class="player-pos">Delantero</div><div class="player-nat">🇧🇷 Brasil</div></div>
+
+      </div>
+
+      <!-- FEMENINO -->
+      <div id="players-fem" class="players-grid hidden-grid">
+
+        <div class="pos-label">Porteras</div>
+        <div class="player-card"><div class="player-number">1</div><div class="player-name">Misa Rodríguez</div><div class="player-pos">Portera</div><div class="player-nat">🇪🇸 España</div></div>
+        <div class="player-card"><div class="player-number">13</div><div class="player-name">Enith Salón</div><div class="player-pos">Portera</div><div class="player-nat">🇻🇪 Venezuela</div></div>
+
+        <div class="pos-label">Defensas</div>
+        <div class="player-card"><div class="player-number">3</div><div class="player-name">Olga Carmona</div><div class="player-pos">Lateral Derecha</div><div class="player-nat">🇪🇸 España</div></div>
+        <div class="player-card"><div class="player-number">4</div><div class="player-name">Ivana Andrés</div><div class="player-pos">Central</div><div class="player-nat">🇪🇸 España</div></div>
+        <div class="player-card"><div class="player-number">5</div><div class="player-name">Rocío Gálvez</div><div class="player-pos">Lateral</div><div class="player-nat">🇪🇸 España</div></div>
+        <div class="player-card"><div class="player-number">2</div><div class="player-name">Lucia Di Guglielmo</div><div class="player-pos">Lateral Izquierda</div><div class="player-nat">🇮🇹 Italia</div></div>
+        <div class="player-card"><div class="player-number">16</div><div class="player-name">Kathellen Sousa</div><div class="player-pos">Central</div><div class="player-nat">🇧🇷 Brasil</div></div>
+
+        <div class="pos-label">Mediocampistas</div>
+        <div class="player-card"><div class="player-number">6</div><div class="player-name">Teresa Abelleira</div><div class="player-pos">Mediocampista</div><div class="player-nat">🇪🇸 España</div></div>
+        <div class="player-card"><div class="player-number">10</div><div class="player-name">Caroline Møller</div><div class="player-pos">Mediocampista</div><div class="player-nat">🇩🇰 Dinamarca</div></div>
+        <div class="player-card"><div class="player-number">14</div><div class="player-name">Maite Oroz</div><div class="player-pos">Mediocampista</div><div class="player-nat">🇪🇸 España</div></div>
+        <div class="player-card"><div class="player-number">22</div><div class="player-name">Claudia Zornoza</div><div class="player-pos">Mediocampista</div><div class="player-nat">🇪🇸 España</div></div>
+
+        <div class="pos-label">Delanteras</div>
+        <div class="player-card star-player"><div class="player-number">7</div><div class="player-name">Linda Caicedo</div><div class="player-pos">Delantera</div><div class="player-nat">🇨🇴 Colombia</div><div class="star-badge">⭐ Estrella</div></div>
+        <div class="player-card star-player"><div class="player-number">11</div><div class="player-name">Athenea del Castillo</div><div class="player-pos">Delantera</div><div class="player-nat">🇪🇸 España</div><div class="star-badge">⭐ Estrella</div></div>
+        <div class="player-card"><div class="player-number">9</div><div class="player-name">Esther González</div><div class="player-pos">Delantera</div><div class="player-nat">🇪🇸 España</div></div>
+        <div class="player-card"><div class="player-number">17</div><div class="player-name">Signe Bruun</div><div class="player-pos">Delantera</div><div class="player-nat">🇩🇰 Dinamarca</div></div>
+        <div class="player-card"><div class="player-number">23</div><div class="player-name">Nahikari García</div><div class="player-pos">Delantera</div><div class="player-nat">🇪🇸 España</div></div>
+
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ===== SECCIÓN POSICIONES ===== -->
+  <section id="tabla">
+    <div class="standings-wrapper">
+      <h2 class="section-title">Tabla de Posiciones</h2>
+      <p class="standings-sub">Temporada 2025/26 · Datos actualizados</p>
+
+      <div class="league-tabs">
+        <button class="tab-btn active" onclick="showTable('laliga', this)">🇪🇸 La Liga</button>
+        <button class="tab-btn" onclick="showTable('ucl', this)">⭐ Champions League</button>
+      </div>
+
+      <!-- LA LIGA -->
+      <div id="table-laliga" class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th class="th-num">#</th>
+              <th class="th-club">Club</th>
+              <th>PJ</th>
+              <th>G</th>
+              <th>E</th>
+              <th>P</th>
+              <th>Pts</th>
+            </tr>
+          </thead>
+          <tbody id="tbody-laliga"></tbody>
+        </table>
+        <p class="table-note">La Liga 2024/25 · Datos en tiempo real</p>
+      </div>
+
+      <!-- CHAMPIONS -->
+      <div id="table-ucl" class="table-container hidden-table">
+        <table>
+          <thead>
+            <tr>
+              <th class="th-num">#</th>
+              <th class="th-club">Club</th>
+              <th>PJ</th>
+              <th>G</th>
+              <th>E</th>
+              <th>P</th>
+              <th>Pts</th>
+            </tr>
+          </thead>
+          <tbody id="tbody-ucl"></tbody>
+        </table>
+        <p class="table-note">UEFA Champions League 2024/25 · Datos en tiempo real</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-logo">
+      <div class="shield small"></div>
+      <span>REAL MADRID CF</span>
+    </div>
+    <p class="footer-text">© 2025 Real Madrid CF · El Club Más Grande del Mundo · Hala Madrid y nada más 🤍</p>
+  </footer>
+
+  <!-- ===== MODAL REGISTRO / LOGIN ===== -->
+  <div id="auth-modal" class="modal hidden">
+    <div class="modal-backdrop" onclick="closeAuthModal()"></div>
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeAuthModal()">×</button>
+      <h3 id="auth-title">Cuenta</h3>
+
+      <div class="auth-tabs">
+        <button id="tab-register" class="tab active" onclick="showAuthTab('register')">Registrarse</button>
+        <button id="tab-login" class="tab" onclick="showAuthTab('login')">Iniciar sesión</button>
+      </div>
+
+      <form id="register-form" class="auth-form">
+        <input type="text" id="reg-username" placeholder="Usuario" required />
+        <input type="password" id="reg-password" placeholder="Contraseña" required />
+        <button type="button" onclick="registerUser()">Crear cuenta</button>
+        <p class="auth-msg" id="reg-msg"></p>
+      </form>
+
+      <form id="login-form" class="auth-form hidden">
+        <input type="text" id="login-username" placeholder="Usuario" required />
+        <input type="password" id="login-password" placeholder="Contraseña" required />
+        <button type="button" onclick="loginUser()">Entrar</button>
+        <p class="auth-msg" id="login-msg"></p>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

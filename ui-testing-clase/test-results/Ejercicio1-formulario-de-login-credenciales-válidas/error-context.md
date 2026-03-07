@@ -1,0 +1,94 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - navigation [ref=e2]:
+    - generic [ref=e5]: REAL MADRID CF
+    - list [ref=e6]:
+      - listitem [ref=e7]:
+        - button "Inicio" [ref=e8] [cursor=pointer]
+      - listitem [ref=e9]:
+        - button "Jugadores" [ref=e10] [cursor=pointer]
+      - listitem [ref=e11]:
+        - button "Posiciones" [ref=e12] [cursor=pointer]
+    - button "Inscribirse" [ref=e13] [cursor=pointer]
+    - generic [ref=e14]: Temporada 2025/26
+  - generic [ref=e15]:
+    - generic [ref=e17]:
+      - generic [ref=e18]: Real Madrid CF
+      - generic [ref=e19]: El Club Más Grande del Mundo · Desde 1902
+      - generic [ref=e20]: ⚽ Temporada 2025 / 26
+      - button "Ver Plantilla" [ref=e21] [cursor=pointer]
+    - generic [ref=e22]:
+      - heading "Palmarés Histórico" [level=2] [ref=e23]
+      - generic [ref=e24]:
+        - generic [ref=e25]:
+          - generic [ref=e26]: 🏆
+          - generic [ref=e27]: "15"
+          - generic [ref=e28]: Champions League
+        - generic [ref=e29]:
+          - generic [ref=e30]: 🥇
+          - generic [ref=e31]: "36"
+          - generic [ref=e32]: Liga Española
+        - generic [ref=e33]:
+          - generic [ref=e34]: 🏅
+          - generic [ref=e35]: "20"
+          - generic [ref=e36]: Copa del Rey
+        - generic [ref=e37]:
+          - generic [ref=e38]: 🌍
+          - generic [ref=e39]: "8"
+          - generic [ref=e40]: Mundial de Clubes
+        - generic [ref=e41]:
+          - generic [ref=e42]: ⭐
+          - generic [ref=e43]: "5"
+          - generic [ref=e44]: Supercopa Europa
+        - generic [ref=e45]:
+          - generic [ref=e46]: 🎖️
+          - generic [ref=e47]: "13"
+          - generic [ref=e48]: Supercopa España
+    - generic [ref=e49]:
+      - heading "Historia del Club" [level=2] [ref=e50]
+      - paragraph [ref=e51]:
+        - text: El Real Madrid Club de Fútbol fue fundado el 6 de marzo de
+        - strong [ref=e52]: "1902"
+        - text: en Madrid, España. Originalmente llamado Madrid Foot-Ball Club, en 1920 el rey Alfonso XIII le otorgó el título de "Real", convirtiéndolo en símbolo del fútbol español y mundial.
+      - paragraph [ref=e53]:
+        - text: Con
+        - strong [ref=e54]: 15 Copas de Europa / Champions League
+        - text: ", el Real Madrid ostenta el récord absoluto de victorias en la competición más importante del mundo. Ha sido elegido por la FIFA como el"
+        - emphasis [ref=e55]: Mejor Club del Siglo XX
+        - text: y es la institución deportiva más valiosa del planeta.
+      - paragraph [ref=e56]: "Su historia está marcada por figuras legendarias: Di Stéfano, Puskás, Zidane, Raúl, Ronaldo Nazário, Cristiano Ronaldo y hoy Vinicius Jr., Kylian Mbappé y Jude Bellingham lideran una nueva era dorada bajo las órdenes de Carlo Ancelotti."
+      - heading "Línea del Tiempo" [level=2] [ref=e57]
+      - generic [ref=e58]:
+        - generic [ref=e59]:
+          - generic [ref=e60]: "1902"
+          - generic [ref=e61]: Fundación del club por Julián Palacios y aficionados madrileños. Primer campeonato de España conquistado ese mismo año.
+        - generic [ref=e62]:
+          - generic [ref=e63]: "1920"
+          - generic [ref=e64]: El rey Alfonso XIII concede el título de "Real" al club. Nace el escudo coronado que el mundo reconoce hoy.
+        - generic [ref=e65]:
+          - generic [ref=e66]: "1947"
+          - generic [ref=e67]: Inauguración del Estadio Santiago Bernabéu, que con su remodelación 2022-2023 se convirtió en el estadio más moderno del mundo.
+        - generic [ref=e68]:
+          - generic [ref=e69]: 1956–60
+          - generic [ref=e70]: 5 Copas de Europa consecutivas. Di Stéfano y Puskás dominan Europa de forma absoluta. Nadie lo ha igualado.
+        - generic [ref=e71]:
+          - generic [ref=e72]: "2000"
+          - generic [ref=e73]: FIFA elige al Real Madrid como el Mejor Club del Siglo XX. Un reconocimiento que resume más de 100 años de grandeza.
+        - generic [ref=e74]:
+          - generic [ref=e75]: 2013–18
+          - generic [ref=e76]: "Era Zidane como entrenador: 4 Champions en 5 años, incluyendo 3 consecutivas. Récord histórico absoluto."
+        - generic [ref=e77]:
+          - generic [ref=e78]: "2022"
+          - generic [ref=e79]: 14ª Champions League con remontadas épicas ante PSG, Chelsea, City y Liverpool. La épica madridista en su máximo esplendor.
+        - generic [ref=e80]:
+          - generic [ref=e81]: "2024"
+          - generic [ref=e82]: 15ª Champions League y llegada de Kylian Mbappé. El proyecto más ambicioso del fútbol moderno toma forma.
+        - generic [ref=e83]:
+          - generic [ref=e84]: "2025"
+          - generic [ref=e85]: Temporada 2025/26 arranca con una plantilla histórica. El Bernabéu ya renovado ruge con más fuerza que nunca.
+  - contentinfo [ref=e86]:
+    - generic [ref=e89]: REAL MADRID CF
+    - paragraph [ref=e90]: © 2025 Real Madrid CF · El Club Más Grande del Mundo · Hala Madrid y nada más 🤍
+```
